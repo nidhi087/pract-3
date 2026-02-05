@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopNow | Home</title>
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">🛍 ShopNow</div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li class="cart">🛒 Cart (<span id="cartCount">0</span>)</li>
+  </ul>
+</nav>
+
+<!-- Products -->
+<section class="products">
+    <div class="card">
+  <h3>Wireless Headphones</h3>
+  <p class="desc">Noise-cancelling Bluetooth headset</p>
+  <p>₹ <span class="price">1999</span></p>
+  <button onclick="addToCart(1999)">Add to Cart</button>
+</div>
+
+<div class="card">
+  <h3>Smart Watch</h3>
+  <p class="desc">Fitness tracker with heart monitor</p>
+  <p>₹ <span class="price">2499</span></p>
+  <button onclick="addToCart(2499)">Add to Cart</button>
+</div>
+
+<div class="card">
+  <h3>Gaming Mouse</h3>
+  <p class="desc">RGB wired gaming mouse</p>
+  <p>₹ <span class="price">899</span></p>
+  <button onclick="addToCart(899)">Add to Cart</button>
+</div>
+
+<div class="card">
+  <h3>Laptop Backpack</h3>
+  <p class="desc">Water-resistant travel backpack</p>
+  <p>₹ <span class="price">1299</span></p>
+  <button onclick="addToCart(1299)">Add to Cart</button>
+</div>
+
+<div class="card">
+  <h3>Bluetooth Speaker</h3>
+  <p class="desc">Portable deep bass speaker</p>
+  <p>₹ <span class="price">1799</span></p>
+  <button onclick="addToCart(1799)">Add to Cart</button>
+</div>
+
+<div class="card">
+  <h3>USB-C Power Bank</h3>
+  <p class="desc">10000mAh fast charging</p>
+  <p>₹ <span class="price">1499</span></p>
+  <button onclick="addToCart(1499)">Add to Cart</button>
+</div>
+
+<div class="card">
+  <h3>Mechanical Keyboard</h3>
+  <p class="desc">Backlit mechanical keys</p>
+  <p>₹ <span class="price">2299</span></p>
+  <button onclick="addToCart(2299)">Add to Cart</button>
+</div>
+
+<div class="card">
+  <h3>Webcam HD</h3>
+  <p class="desc">1080p video calling camera</p>
+  <p>₹ <span class="price">1599</span></p>
+  <button onclick="addToCart(1599)">Add to Cart</button>
+</div>
+
+<div class="card">
+  <h3>Wireless Earbuds</h3>
+  <p class="desc">Touch control earbuds</p>
+  <p>₹ <span class="price">1899</span></p>
+  <button onclick="addToCart(1899)">Add to Cart</button>
+</div>
+
+</section>
+
+</section>
+
+<!-- Total -->
+<div class="total">
+  Total Amount: ₹ <span id="totalPrice">0</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
